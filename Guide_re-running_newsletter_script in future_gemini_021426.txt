@@ -1,0 +1,22 @@
+Guide to re-running script in future:
+
+The "Next Month" Workflow (3 Steps)
+
+    Open VS Code: Open your AI_Newsletter_App folder.
+
+    Activate your Environment: Open the terminal in VS Code and type:
+    Bash
+
+    conda activate ai_news_env
+
+    Launch the App: Type:
+    Bash
+
+    streamlit run app.py
+
+Pro-Tip: The "Update" Command
+
+While you don't need to reinstall, AI libraries (like anthropic) move fast. If you come back in a few months and the script feels "buggy," just run this one command in your terminal to get the latest features:
+Bash
+
+pip install --upgrade anthropic streamlit

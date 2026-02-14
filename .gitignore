@@ -1,0 +1,30 @@
+# Sensitive Data - DO NOT REMOVE
+.env
+
+# Python Environment files
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+pyvenv.cfg
+
+# Conda environment (if local)
+conda-env/
+
+# Streamlit-specific folders
+.streamlit/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Project-specific logs or outputs
+AI_Intelligence_Report_*.txt
+*.log
